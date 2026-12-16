@@ -1,0 +1,6 @@
+*.vcd
+*.out
+alu_test
+*.tmp
+
+
